@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"\\(Get-Item ''C:\\\\Users\\\\offic\\\\OneDrive\\\\Desktop\\\\Ai-Hrms\\\\hrms-ai.zip''\\).Length / 1MB\")",
+      "Read(//c/Users/offic/OneDrive/Desktop/Ai-Hrms/**)",
+      "Bash(powershell -Command \":*)"
+    ]
+  }
+}

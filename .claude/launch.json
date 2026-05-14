@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Dev Server (Vite)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000
+    },
+    {
+      "name": "Preview Server (Vite)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "preview"],
+      "port": 4173
+    },
+    {
+      "name": "f2f-standalone",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "4500", "C:\\Users\\offic\\OneDrive\\Desktop\\f2f-interview-standalone"],
+      "port": 4500
+    }
+  ]
+}
